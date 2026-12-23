@@ -1,0 +1,7 @@
+# The .py scripts use only the Python standard library.
+# These packages are for reliability_ml_experiment.ipynb
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
